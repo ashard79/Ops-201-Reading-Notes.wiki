@@ -1,3 +1,3 @@
 ### Dev Tools
 
-Dev Tools is a extreme importance to the tech world as they offer great tools to developers around the world. GitHub for example, is a platform where code can get stored and worked on by different developers. Visual Studio offers developers a lot of control while coding on the platform such as editing, debugging, testing and deployment to the cloud.
+Dev Tools is a extreme importance to the tech world as they offer great tools to developers around the world. GitHub for example, is a platform where code can get stored and worked on by different developers. Visual Studio offers developers a lot of control while coding on the platform such as editing, debugging, testing and deployment to the cloud. I believe learning these tools will help me become better when dealing with code as this will give me a better understanding how it works.
