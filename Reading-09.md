@@ -1,0 +1,3 @@
+### Workstation Deployment SOP
+
+In the read, it described what a Standard operating procedure is and guidelines in creating one. I feel understanding how and why SOD's are important will help me to learn about policy deployment. The read also explained the five guiding principles for writing a SOP. The first is keeping it simple. The rest follows as SOP's must be portable, make the flowcharts and diagrams tell a story, make sure its consistent and make it about the audience. Policies are designed to steer the organization to which goals they would like to achieve.
