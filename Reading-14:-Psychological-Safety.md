@@ -20,6 +20,6 @@ Although during my previous employment i worked mostly alone, every friday my ga
 3. What impact do teams that operate with a high degree of psychological safety have on their company and the team members?
 ***
 
-I feel teams that has a high degree of psychological safety within a company will have higher productivity, plus better communication within each other. My previous job had a very high turnover rate i believe has to do with having poor safety team practices. Through experience my coworkers had miserable looks on their faces every morning due to the nature of the job, especially team work practices.   
+I feel teams that has a high degree of psychological safety within a company will have higher productivity, plus better communication within each other. My previous job had a very high turnover rate i believe has to do with having poor safety team practices. Through experience my coworkers had miserable looks on their faces every morning due to the nature of the job, especially team work practices. Teams with high degrees enjoy the job more because their opinions matter. due to human nature, no one wants to feel like they don't have a voice as this can mess with the psychology of how a person feels.
 
 
